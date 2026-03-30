@@ -1,0 +1,56 @@
+#include<iostream>
+using namespace std;
+
+class student
+{
+  private:
+    int id;
+    string name;
+    int mark;
+
+  public:
+    student(int id, string name, int mark)
+    {
+      this -> id = id;
+      this -> name = name;
+      this -> mark = mark;
+    }
+
+    void get()
+    {
+      cout<<"id = "<<id<<endl;
+      cout<<"name = "<<name<<endl;
+      cout<<"mark = "<<mark<<endl;
+    }
+      
+};
+
+int main()
+{
+  
+    int id;
+    string name;
+    int mark;
+  
+
+   student * students[3];
+
+   for(int i=0; i<3; i++)
+   {
+    cout<<"Enter id = ";
+    cin>>id;
+
+    cout<<"Enter name = ";
+    cin>>name;
+
+    cout<<"Enter mark = ";
+    cin>>mark;
+
+    students[i] = new  student(id,name,mark);
+   }
+
+   for(int i=0; i<3; i++)
+   {
+    students[i]->get();
+   }
+}
